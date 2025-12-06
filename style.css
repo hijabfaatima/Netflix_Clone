@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', 'sans-serif';
+}
+
+body {
+    background-color: black;
+
+}
+
+.main {
+    background-image: url(Assets/Images/Background\ image.jpg);
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    height: 90vh;
+    position: relative;
+}
+
+.main .box {
+    height: 90vh;
+    width: 100%;
+    opacity: 0.67;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    max-width: 60vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 62px;
+}
+
+nav img {
+    color: red;
+    width: 134px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: 'martal sans', 'sans-serif';
+    height: 88.3%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+}
+
+.hero> :nth-child(1) {
+    font-family: 'Poppins', 'sans-serif';
+    font-weight: bolder;
+    font-size: 48px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 700;
+    font-size: 22px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 400;
+    font-size: 17px;
+    text-align: center;
+}
+
+.seperation {
+    height: 7px;
+    background-color: rgba(128, 128, 128, 0.669);
+    position: relative;
+}
+
+.btn {
+    padding: 3px 8px;
+    font-weight: 400;
+    background-color: white;
+
+}
+
+.btn-red {
+    background-color: red;
+    padding: 3px 24px;
+    color: white;
+    font-size: 20px;
+    border-radius: 4px;
+    border: 1px solid red;
+    font-weight: 600;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+    border-radius: 4px;
+    border: 1px solid red;
+}
+
+.btn-red-eng {
+    background-color: rgba(50, 49, 49, 0.2);
+    color: white;
+    border-radius: 4px;
+    border: 1px solid white;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.main input {
+    padding: 12px 101px 8px 14px;
+    font-size: 12px;
+    font-weight: 900;
+    color: white;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.2);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+}
+
+
+.sec-img {
+    padding: 50px;
+    position: relative;
+    width: 30vw;
+    display: flex;
+    gap: 13px;
+
+}
+
+section.first>div {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0px;
+}
+
+.one {
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+.two {
+    font-size: 24px;
+}
+
+.faq h2 {
+    font-weight: 600;
+    text-align: center;
+    font-size: 38px;
+}
+
+.faq {
+    background: black;
+    color: white;
+    padding: 20px;
+
+}
+
+.faqbox {
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    padding: 24px;
+    max-width: 73vw;
+    margin: 10px auto;
+    cursor: pointer;
+    transition: all 1s ease-out;
+}
+
+.faqbox:hover {
+    background-color: #6a6767;
+}
+
+.end {
+    display: flex;
+    justify-content: center;
+}
+
+.button {
+    padding: 12px 101px 8px 14px;
+    font-size: 12px;
+    font-weight: 900;
+    color: white;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.2);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+
+footer {
+    color: white;
+    max-width: 80vw;
+    margin: auto;
+    padding: 14px;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+    padding: 14px;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer a {
+    text-decoration: underline;
+    font-size: 14px;
+    color: white;
+    gap: 32px;
+}
+
+.questions {
+    padding: 24px 0;
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 572px) {
+    nav {
+        max-width: 90vw;
+    }
+
+    .first {
+        flex-wrap: wrap;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .hero> :nth-child(3) {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .faq h2 {
+        font-size: 32px;
+    }
+}
