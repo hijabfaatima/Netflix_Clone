@@ -145,20 +145,18 @@ nav button {
     align-items: center;
 }
 
-
 .sec-img {
     padding: 50px;
     position: relative;
     width: 30vw;
     display: flex;
     gap: 13px;
-
 }
 
 section.first>div {
     display: flex;
     flex-direction: column;
-    padding: 34px 0px;
+    padding: 34px;
 }
 
 .one {
